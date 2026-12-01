@@ -1,6 +1,6 @@
 cask "dockanchor" do
-  version "2.2.1"
-  sha256 "8179d878616a1c2de3e33a2a84b597b50f43560e9b459e0dab43d7c19fa8be8a"
+  version "2.3.0"
+  sha256 "2a507099bd21215950feb61c287450875f866ade5e07abd79be6ce84e93542f8"
 
   url "https://github.com/trendelkamp/DockAnchor/releases/download/v#{version}/DockAnchor-#{version}.zip"
   name "DockAnchor"
@@ -17,8 +17,11 @@ cask "dockanchor" do
 
   app "DockAnchor.app"
 
+  uninstall quit: "net.trendelkamp.DockAnchor"
+
   zap trash: [
     "~/Library/Application Support/DockAnchor",
     "~/Library/Preferences/bwyatt.DockAnchor.plist",
+    "~/Library/Preferences/net.trendelkamp.DockAnchor.plist",
   ]
 end
