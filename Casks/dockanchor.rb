@@ -1,6 +1,6 @@
 cask "dockanchor" do
-  version "2.3.1"
-  sha256 "79f13f3835ce010ff3e50e13c27669ecf764bf08b7463ca2ae11f089c39766d9"
+  version "2.3.2"
+  sha256 "19fe139e1643c2e268322da531ed10040a7ccca7576eb28b6b0385378c08fe2b"
 
   url "https://github.com/trendelkamp/DockAnchor/releases/download/v#{version}/DockAnchor-#{version}.zip"
   name "DockAnchor"
